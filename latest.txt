@@ -1,1 +1,1 @@
-GIU1 2612281610 4659840 ed3bc1d065e7e75fd022bcf88f8923aa2018cdb7c665b1a94dfd9e491c535811 game-2612281610.bin Sound back to its normal volume
+GIU1 2612281700 4673824 85adb3d60d252b4e1a52f1c9c47b7cdc53de0d302740514c60098ec77ff65478 game-2612281700.bin Music, mini-games for 2 to 4, fewer power-ups
