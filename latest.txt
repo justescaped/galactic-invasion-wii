@@ -1,1 +1,1 @@
-GIU1 2612281340 4654240 0b054607a204ea1bcfac2033481d82c045a864ab448340527e5bb94834df1edd game-2612281340.bin The Exit button now shows the Home icon
+GIU1 2612281355 4656384 656a45400e242a2685885ead3310acd9daaaa7ebafc8386e3f4692da1fba9fa9 game-2612281355.bin Sideways menus and steadier downloads
